@@ -17,23 +17,16 @@
      ...,',;:cddxl;',::;c;c;,o:::dxxxolcl:'. 
 ```                                                                  
 # 🧑‍💻 | About me
-I would describe myself as an avid bedroom tinkerer. I love poking around with my devices, understanding them at a deeper level, modifying them and using for purposes not intended by their creators. I have invested an ungodly amount of time in this field :).
+There is still a living human being maintaining this account! At the moment I'm pursuing cs&e undergraduate studies. In the free time I'm experimenting with niche and authentic projects trying to experiment, mess around, and who knows, solve problems the industry mostly overlooked or considered "Good Enough". Curiosity is the most sacred gift to have especially in these artificial sloppy times.
 
-Ever since I was little, I loved tweaking and changing parts of my devices. Ranging from simple things such as helping set up a new printer to more ambitious ones like exploiting my game console’s operating system to inject custom functionality. I always find a project I do want to invest a lot of time researching, implementing it and share it to other people.
+# ℹ️ | Stats and More Information
 
-# 📫 |Contact info
+<img align="right" width="450" height="300" src="https://github-stats-extended.vercel.app/api?username=Ty3r0X&hide_title=true&show_icons=true&include_all_commits=true&theme=aura"/>
 
-<img align="right" width="450" height="300" src="./profile/stats.svg"/>
+Despite me commiting mostly to [Codeberg](https://codeberg.org/Ty3r0X) and other code forges (probably my selfhosted Git server), I do ocassionally post things online from time to time. 
 
-| Protocol / Website | Contact link |
-|--------------------|--------------|
-| XMPP               |[ty3r0x@chaox.ro](xmpp:ty3r0x@chaox.ro)
-| IRC                |ty3r0x @ libera.chat
-| E-mail             |[ty3r0x-at-disroot-dot-org](mailto:ty3r0x@disroot.org)
-| Reddit             |[u/TechGuy_OnTGB](https://www.reddit.com/u/TechGuy_OnTGB)
-| Discord            |Ty3r0x#4174
-| Matrix             |[ty3r0x@melroy.org](matrix:ty3r0x@melroy.org)
-
+- My Website: [ty3r0x.chaox.ro](https://ty3r0x.chaox.ro) (📢 [atom.xml](https://ty3r0x.chaox.ro/blog/atom.xml))
+- My CV: [CV PDF](https://ty3r0x.chaox.ro/cv)
 
 # 👨🏻‍🎓 | Currently learning
 
